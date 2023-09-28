@@ -1,2 +1,1 @@
-![Texto alternativo](ruta-a-la-imagen.png)
-
+Untitled (1).png
